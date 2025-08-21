@@ -1,0 +1,10 @@
+.nur{
+  border: 2px ;
+  width: 225px;
+  height: 220px;
+  background-size: cover;
+  display: flex;
+  background-position: center;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9p0cGHSK5a3BlI6fMPZY-9cZ7PPV4deu91Q&s");
+}
+
